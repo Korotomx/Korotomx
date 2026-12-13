@@ -16,19 +16,6 @@
 
 ---
 
-## Learning path
-
-```mermaid
-flowchart TD
-    M["Mathematics<br/>linear algebra · probability · calculus"] --> T["AI theory<br/>deep learning · vision · sequence models"]
-    L["C++ / Python engineering"] --> T
-    T --> E["Deployment<br/>PyTorch → ONNX → TensorRT"]
-    E --> R["Robotics<br/>ROS 2 · perception · control"]
-    W["Technical writing<br/>notes · docs · README"] --> R
-```
-
-Mathematics gives the tools, AI theory gives the map, and deployment turns the map into a system that runs. The engineering and writing tracks support all three.
-
 ## About
 
 - **Focus.** Learning AI end to end — the mathematical foundations, the models, and running them on real hardware.
