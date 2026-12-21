@@ -35,6 +35,33 @@
 
 <p align="center"><sub>Regenerated daily by <a href=".github/workflows/profile-assets.yml">GitHub Actions</a> — contributions from the GitHub GraphQL API, notebook counts from the private STD tree (aggregate only, content never leaves the repo).</sub></p>
 
+## Visual lab — concepts
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/lab/constellation/constellation.svg?v=1" alt="01 · STD Knowledge Constellation">
+</p>
+<p align="center"><sub><b>01 · STD Knowledge Constellation</b> — A star-map of the private notebook — subject clusters sized by note count. · <a href="lab/constellation/constellation.svg">SVG</a></sub></p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/lab/contribution/contribution.svg?v=1" alt="02 · Contribution Terrain">
+</p>
+<p align="center"><sub><b>02 · Contribution Terrain</b> — Last 30 days of contributions as a luminous ridgeline terrain with a live scan beam. · <a href="lab/contribution/contribution.svg">SVG</a></sub></p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/lab/algorithm/algorithm.svg?v=1" alt="03 · Learning in Motion">
+</p>
+<p align="center"><sub><b>03 · Learning in Motion</b> — Sobel edge detection pipeline: pixels → 3×3 filter → gradient magnitude. · <a href="lab/algorithm/algorithm.svg">SVG</a></sub></p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/lab/timeline/timeline.svg?v=1" alt="04 · Mission Rail 2026">
+</p>
+<p align="center"><sub><b>04 · Mission Rail 2026</b> — A pulsing timeline of 2026 projects and coursework milestones. · <a href="lab/timeline/timeline.svg">SVG</a></sub></p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/lab/terminal/terminal.svg?v=1" alt="05 · NOW / world.sh">
+</p>
+<p align="center"><sub><b>05 · NOW / world.sh</b> — Terminal HUD with typewriter focus block and live notebook/contribution stats. · <a href="lab/terminal/terminal.svg">SVG</a></sub></p>
+
 ## What I'm working on
 
 - **C / C++ finals** — pointers, memory, OOP, templates, STL; notes and past-paper drills.
