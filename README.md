@@ -32,15 +32,21 @@
 
 ## Selected work
 
-<p align="left"><a href="https://github.com/Korotomx/TRIAL"><img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/work-backward.svg?v=1" alt="Backward — Turns a paper, lecture note or transcript into a prerequisite graph — every node anchored to a quote, every edge carrying a warrant."></a></p>
-
-[Live demo](https://prereq-graph-za77za4aexl.qoder.zone/)
-
-<p align="left"><a href="https://github.com/Korotomx/foundhidden"><img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/work-foundhidden.svg?v=1" alt="foundhidden — Reproducible visual lab for the FoundHidden / Obama algorithm: pixel inspector, solution library, preview and comparison, 100 tests."></a></p>
-
-<p align="left"><a href="https://github.com/Korotomx/cloudcampus-helper"><img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/work-cloudcampus.svg?v=1" alt="cloudcampus-helper — Local browser automation for Moodle / H5P coursework: extract, answer, fill in the real UI, report."></a></p>
-
-<p align="left"><img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/work-std.svg?v=1" alt="STD — Personal knowledge base for mathematics, AI, systems, robotics and engineering notes."></p>
+<!-- SELECTED_WORK:START -->
+<p align="left">
+  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Turn papers..." src="./assets/work-1.svg?v=f808c1b9c406" /></a>
+</p>
+<p align="left"><sub><a href="https://prereq-graph-za77za4aexl.qoder.zone/">Live demo ↗</a></sub></p>
+<p align="left">
+  <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=28ba3e1ba3fc" /></a>
+</p>
+<p align="left">
+  <a href="https://github.com/Korotomx/cloudcampus-helper"><img align="center" alt="Korotomx/cloudcampus-helper — Local browser..." src="./assets/work-3.svg?v=cce93453961b" /></a>
+</p>
+<p align="left">
+  <img align="center" alt="Korotomx/STD — Personal..." src="./assets/work-4.svg?v=174ab324dfa0" />
+</p>
+<!-- SELECTED_WORK:END -->
 
 ## GitHub Stats
 
