@@ -1,0 +1,42 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=Korotomx&show_icons=true&count_private=true&custom_title=Korotomx%27s%20GitHub%20Stats&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB&icon_color=EE8F4E&ring_color=A78BFA"
+          path: profile/stats.svg
+          token: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=Korotomx&layout=compact&langs_count=6&card_width=350&size_weight=0.5&count_weight=0.5&count_private=true&hide=html,css,jupyter%20notebook&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB"
+          path: profile/top-langs.svg
+          token: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet || (git commit -m "Update README cards" && git push)
