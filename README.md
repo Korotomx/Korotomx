@@ -42,8 +42,8 @@
 ## GitHub Stats
 
 <p align="center">
-  <img width="49%" alt="Korotomx's GitHub Stats" src="./profile/stats.svg" />
-  <img width="49%" alt="Most Used Languages" src="./profile/top-langs.svg" />
+  <img height="172" align="center" alt="Korotomx's GitHub Stats" src="./profile/stats.svg" />
+  <img height="172" align="center" alt="Most Used Languages" src="./profile/top-langs.svg" />
 </p>
 
 ## Notes
