@@ -8,6 +8,7 @@ Data sources (fetched at render time, pulled in by .github/workflows/profile-ass
 Outputs:
   assets/hero-dark.svg / hero-light.svg
   assets/telemetry-dark.svg / telemetry-light.svg
+  assets/now-terminal.svg
 """
 from __future__ import annotations
 
@@ -301,6 +302,17 @@ def telemetry_svg(theme: str, contrib: dict, notes_total: int, subject_rows: lis
 </svg>'''
 
 
+def now_terminal_svg(contrib: dict, notes_total: int) -> str:
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    template = open(os.path.join(script_dir, "templates", "now-terminal.svg"), encoding="utf-8").read()
+    return (
+        template
+        .replace("{{notes}}", f"{notes_total}")
+        .replace("{{streak}}", f"{contrib['streak']}")
+        .replace("{{total}}", f"{contrib['total']:,}")
+    )
+
+
 def main() -> int:
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
@@ -317,10 +329,11 @@ def main() -> int:
     for theme in ("dark", "light"):
         svg = telemetry_svg(theme, contrib, notes_total, rows, subject_count)
         open(os.path.join(assets, f"telemetry-{theme}.svg"), "w", encoding="utf-8").write(svg)
+    open(os.path.join(assets, "now-terminal.svg"), "w", encoding="utf-8").write(now_terminal_svg(contrib, notes_total))
 
     print(f"contributions={contrib['total']} streak={contrib['streak']} active_days={contrib['active_days']}")
     print(f"std_notes={notes_total} subjects={subject_count} top={rows}")
-    print("wrote hero+telemetry dark/light SVGs to", assets)
+    print("wrote hero+telemetry+terminal SVGs to", assets)
     return 0
 
 
