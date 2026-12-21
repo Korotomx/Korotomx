@@ -10,7 +10,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/) [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/) [![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit) [![TensorRT](https://img.shields.io/badge/TensorRT-000000?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/tensorrt) [![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)](https://docs.ros.org/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org/)
 
-[![Email](https://img.shields.io/badge/Email-melusine0402%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:melusine0402@gmail.com)
+[![Email](https://img.shields.io/badge/Email-melusine0402%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:melusine0402@gmail.com) [![X](https://img.shields.io/badge/X-@Korotomx-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Korotomx)
 
 </div>
 
@@ -25,16 +25,16 @@
 
 ## What I'm working on
 
-- **C / C++ finals** — pointers, memory, OOP, templates, STL; notes and past-paper drills.
-- **Calculus** — single-variable limits, derivatives, integrals; exam-oriented problem sets.
-- **Python from a C++ perspective** — OOP, generators, mutability, NumPy vectorization.
-- **GPU deployment** — PyTorch → ONNX → TensorRT; preprocessing kernels and memory reuse.
+- **GPU deployment** — PyTorch → ONNX → TensorRT; CUDA preprocessing kernels, letterbox and memory reuse.
+- **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo.
 - **ROS 2** — nodes, topics, services, and a completed course project.
+- **Knowledge systems** — a growing private notebook (STD) and small reproducible visual labs.
 
 ## Selected work
 
 | Repository | What it is | Stack |
 | --- | --- | --- |
+| [Backward](https://github.com/Korotomx/TRIAL) | Turns a paper, lecture note or transcript into a prerequisite graph — every node anchored to a quote, every edge carrying a warrant. [Live demo](https://prereq-graph-za77za4aexl.qoder.zone/) | React · TypeScript · Deno |
 | [foundhidden](https://github.com/Korotomx/foundhidden) | Reproducible visual lab for the FoundHidden / Obama algorithm: pixel inspector, solution library, preview and comparison, 100 tests. | Python |
 | [cloudcampus-helper](https://github.com/Korotomx/cloudcampus-helper) | Local browser automation for Moodle / H5P coursework: extract, answer, fill. | JavaScript |
 | STD (private) | Personal knowledge base for mathematics, AI, systems, and engineering notes. | Markdown |
@@ -48,7 +48,7 @@
 
 ## Notes
 
-The STD notebook (private) is organized by subject: `Math/` for linear algebra, probability and calculus; `Artificial_Intelligence/` for 6.S191, CUDA / TensorRT, Python and algorithms; `LOC/` for C / C++ and Python; `ROS2/` for communication, nodes and the course project; `English/` and `Writing/` for technical English and writing; `Sight/` for long-form article notes; and `Maps/` for topic maps.
+The STD notebook (private) is organized by subject: `Math/` for linear algebra, probability and calculus; `Artificial_Intelligence/` for 6.S191, CUDA / TensorRT, Python, algorithms and RL; `LOC/` for C / C++ and Python; `ROS2/` for communication, nodes and the course project; `English/` for technical English, vocabulary and writing; `Sight/` for long-form article notes; and `Maps/` for topic maps.
 
 <div align="center">
 
