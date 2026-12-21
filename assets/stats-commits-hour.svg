@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" font-family="Arial, Liberation Sans, sans-serif">
+<title>Commits (Asia/Shanghai)</title>
+<rect x=".5" y=".5" width="559" height="219" rx="12" fill="#12121B" stroke="#2A2A3B"/>
+<text x="24" y="36" font-size="21" fill="#A78BFA" font-weight="700" text-anchor="start">Commits (Asia/Shanghai)</text>
+<path d="M49 176H537" stroke="#2A2A3B"/>
+<text x="40" y="181" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="end">0</text>
+<path d="M49 147H537" stroke="#2A2A3B"/>
+<text x="40" y="152" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="end">6</text>
+<path d="M49 118H537" stroke="#2A2A3B"/>
+<text x="40" y="123" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="end">12</text>
+<path d="M49 89H537" stroke="#2A2A3B"/>
+<text x="40" y="94" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="end">18</text>
+<path d="M49 60H537" stroke="#2A2A3B"/>
+<text x="40" y="65" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="end">24</text>
+<rect x="56" y="127.67" width="14" height="48.33" rx="3" fill="#A78BFA"><title>0:00 · 10</title></rect>
+<text x="63" y="200" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="middle">0</text>
+<rect x="76" y="156.67" width="14" height="19.33" rx="3" fill="#A78BFA"><title>1:00 · 4</title></rect>
+<rect x="96" y="176.00" width="14" height="0.00" rx="3" fill="#A78BFA"><title>2:00 · 0</title></rect>
+<rect x="116" y="142.17" width="14" height="33.83" rx="3" fill="#A78BFA"><title>3:00 · 7</title></rect>
+<rect x="136" y="166.33" width="14" height="9.67" rx="3" fill="#A78BFA"><title>4:00 · 2</title></rect>
+<rect x="156" y="176.00" width="14" height="0.00" rx="3" fill="#A78BFA"><title>5:00 · 0</title></rect>
+<rect x="176" y="176.00" width="14" height="0.00" rx="3" fill="#A78BFA"><title>6:00 · 0</title></rect>
+<text x="183" y="200" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="middle">6</text>
+<rect x="196" y="171.17" width="14" height="4.83" rx="3" fill="#A78BFA"><title>7:00 · 1</title></rect>
+<rect x="216" y="171.17" width="14" height="4.83" rx="3" fill="#A78BFA"><title>8:00 · 1</title></rect>
+<rect x="236" y="171.17" width="14" height="4.83" rx="3" fill="#A78BFA"><title>9:00 · 1</title></rect>
+<rect x="256" y="93.83" width="14" height="82.17" rx="3" fill="#A78BFA"><title>10:00 · 17</title></rect>
+<rect x="276" y="142.17" width="14" height="33.83" rx="3" fill="#A78BFA"><title>11:00 · 7</title></rect>
+<rect x="296" y="132.50" width="14" height="43.50" rx="3" fill="#A78BFA"><title>12:00 · 9</title></rect>
+<text x="303" y="200" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="middle">12</text>
+<rect x="316" y="122.83" width="14" height="53.17" rx="3" fill="#A78BFA"><title>13:00 · 11</title></rect>
+<rect x="336" y="69.67" width="14" height="106.33" rx="3" fill="#EE8F4E"><title>14:00 · 22</title></rect>
+<rect x="356" y="132.50" width="14" height="43.50" rx="3" fill="#A78BFA"><title>15:00 · 9</title></rect>
+<rect x="376" y="69.67" width="14" height="106.33" rx="3" fill="#EE8F4E"><title>16:00 · 22</title></rect>
+<rect x="396" y="108.33" width="14" height="67.67" rx="3" fill="#A78BFA"><title>17:00 · 14</title></rect>
+<rect x="416" y="118.00" width="14" height="58.00" rx="3" fill="#A78BFA"><title>18:00 · 12</title></rect>
+<text x="423" y="200" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="middle">18</text>
+<rect x="436" y="69.67" width="14" height="106.33" rx="3" fill="#EE8F4E"><title>19:00 · 22</title></rect>
+<rect x="456" y="103.50" width="14" height="72.50" rx="3" fill="#A78BFA"><title>20:00 · 15</title></rect>
+<rect x="476" y="74.50" width="14" height="101.50" rx="3" fill="#A78BFA"><title>21:00 · 21</title></rect>
+<rect x="496" y="89.00" width="14" height="87.00" rx="3" fill="#A78BFA"><title>22:00 · 18</title></rect>
+<rect x="516" y="137.33" width="14" height="38.67" rx="3" fill="#A78BFA"><title>23:00 · 8</title></rect>
+<text x="523" y="200" font-size="15" fill="#9CA3AF" font-weight="400" text-anchor="middle">23</text>
+</svg>

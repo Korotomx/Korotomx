@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" font-family="Arial, Liberation Sans, sans-serif">
+<title>Korotomx's GitHub Stats</title>
+<rect x=".5" y=".5" width="559" height="219" rx="12" fill="#12121B" stroke="#2A2A3B"/>
+<text x="24" y="36" font-size="21" fill="#A78BFA" font-weight="700" text-anchor="start">Korotomx's GitHub Stats</text>
+<path transform="translate(24 55)" d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L10 15.4l-5.6 2.9 1.1-6.2L1 7.7l6.2-.9Z" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="71" font-size="17" fill="#E5E7EB" font-weight="700" text-anchor="start">Total Stars Earned</text>
+<text x="322" y="71" font-size="17" fill="#E5E7EB" font-weight="400" text-anchor="end">3</text>
+<path transform="translate(24 85)" d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M10 5v5l4 2" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="101" font-size="17" fill="#E5E7EB" font-weight="700" text-anchor="start">Total Commits (last year)</text>
+<text x="322" y="101" font-size="17" fill="#E5E7EB" font-weight="400" text-anchor="end">1.2k</text>
+<path transform="translate(24 115)" d="M4 7v6M4 3a2 2 0 1 0 .01 0M4 13a2 2 0 1 0 .01 0M16 13a2 2 0 1 0 .01 0M16 13V8q0-3-3-3h-3m3-3-3 3 3 3" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="131" font-size="17" fill="#E5E7EB" font-weight="700" text-anchor="start">Total PRs</text>
+<text x="322" y="131" font-size="17" fill="#E5E7EB" font-weight="400" text-anchor="end">0</text>
+<path transform="translate(24 145)" d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M10 6v5m0 3v.2" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="161" font-size="17" fill="#E5E7EB" font-weight="700" text-anchor="start">Total Issues</text>
+<text x="322" y="161" font-size="17" fill="#E5E7EB" font-weight="400" text-anchor="end">0</text>
+<path transform="translate(24 175)" d="M17 14H5a2 2 0 0 0 0 4h12V2H5a2 2 0 0 0-2 2v12M7 3v6l2-1 2 1V3" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="55" y="191" font-size="17" fill="#E5E7EB" font-weight="700" text-anchor="start">Contributed to (last year)</text>
+<text x="322" y="191" font-size="17" fill="#E5E7EB" font-weight="400" text-anchor="end">6</text>
+<circle cx="442" cy="124" r="62" fill="none" stroke="#2A2A3B" stroke-width="9"/>
+<circle cx="442" cy="124" r="62" fill="none" stroke="#A78BFA" stroke-width="9" stroke-dasharray="342 48" stroke-linecap="round" transform="rotate(-90 442 124)"/>
+<text x="442" y="129" font-size="36" fill="#E5E7EB" font-weight="700" text-anchor="middle">1.2k</text>
+<text x="442" y="152" font-size="13" fill="#9CA3AF" font-weight="700" text-anchor="middle">COMMITS</text>
+</svg>

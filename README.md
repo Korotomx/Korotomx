@@ -42,12 +42,12 @@
 ## GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-general.svg" alt="Korotomx’s GitHub statistics" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-languages-commit.svg" alt="Top languages by commit" />
 </p>
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-languages-repo.svg" alt="Repositories per language" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-commits-hour.svg" alt="Commits by hour in Asia/Shanghai" />
 </p>
 
 ## Notes
