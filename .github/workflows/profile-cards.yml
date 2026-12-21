@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile-cards.yml"
+      - "scripts/normalize_card_heights.py"
 
 permissions:
   contents: write
@@ -33,6 +34,9 @@ jobs:
           options: "username=Korotomx&layout=compact&langs_count=6&card_width=350&size_weight=0.5&count_weight=0.5&count_private=true&hide=html,css,jupyter%20notebook&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB"
           path: profile/top-langs.svg
           token: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+
+      - name: Normalize card heights
+        run: python3 scripts/normalize_card_heights.py
 
       - name: Commit cards
         run: |
