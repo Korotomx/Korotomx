@@ -1,68 +1,61 @@
-### Hi, I'm Korotomx · What you see is the world
+<div align="center">
 
-I study AI end to end — the mathematics underneath, the models in the middle, and the code that makes them run on real hardware. Currently somewhere between deep learning, computer vision, GPU deployment, and robotics.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Wir+m%C3%BCssen+wissen%2C+wir+werden+wissen;Ad+astra+per+aspera;Dubito+Ergo+Cogito%2C+Cogito+Ergo+Sum" alt="Wir müssen wissen, wir werden wissen" />
 
-<p align="left">
-  <samp>
-    <a href="mailto:melusine0402@gmail.com">email</a> ·
-    <a href="https://github.com/Korotomx?tab=repositories">repositories</a>
-  </samp>
-</p>
+### *所见即世界*
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=GitHub%20Stats&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB&icon_color=EE8F4E&ring_color=A78BFA" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=GitHub%20Stats&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430&icon_color=D97706&ring_color=7C3AED" />
-    <img height="172" align="center" alt="Korotomx's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=GitHub%20Stats&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430&icon_color=D97706&ring_color=7C3AED" />
-  </picture>&nbsp;&nbsp;<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=6&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,css&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=6&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,css&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430" />
-    <img height="172" align="center" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=6&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,css&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430" />
-  </picture>
-</p>
+*What you see is the world.*
 
-### Currently
+**Deep Learning · Computer Vision · GPU Deployment · Robotics**
 
-- **GPU deployment** — PyTorch → ONNX → TensorRT; CUDA preprocessing kernels, letterbox, memory reuse.
-- **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo.
-- **ROS 2** — nodes, topics, services; course project completed.
-- **Knowledge systems** — a private notebook (`STD`) with 900+ notes across 11 subjects.
-- **Finals** — C / C++ and single-variable calculus, until the end of December.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/) [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/) [![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit) [![TensorRT](https://img.shields.io/badge/TensorRT-000000?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/tensorrt) [![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)](https://docs.ros.org/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org/)
 
-### Selected work
+[![Email](https://img.shields.io/badge/Email-melusine0402%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:melusine0402@gmail.com)
 
-| Repository | What it is | Stack |
-| --- | --- | --- |
-| [Backward](https://github.com/Korotomx/TRIAL) | Turns a paper, lecture note or transcript into a prerequisite graph — every node anchored to a quote, every edge carrying a warrant. [Live demo](https://prereq-graph-za77za4aexl.qoder.zone/) | React · TypeScript · Deno |
-| [foundhidden](https://github.com/Korotomx/foundhidden) | Every color used exactly once: optimal RGB-cube assignment, animated Voronoi pixels, pixel inspector and 100 tests. | Python |
-| [cloudcampus-helper](https://github.com/Korotomx/cloudcampus-helper) | Local browser automation for Moodle / H5P coursework: extract, answer, fill in the real UI, report. | JavaScript · Playwright |
-| STD (private) | Personal knowledge base for mathematics, AI, systems, robotics and engineering notes. | Markdown |
-
-### Notebook
-
-<details>
-<summary><samp>STD — private knowledge base</samp></summary>
-
-<br />
-
-Everything I learn lands in `STD/`, organized by subject:
-
-```text
-STD/
-├── Artificial_Intelligence/   # 6.S191, CUDA / TensorRT, Python, RL, ALGO
-├── Math/                      # linear algebra, probability, calculus
-├── LOC/                       # C / C++, Python
-├── ROS2/                      # nodes, topics, services, course project
-├── English/                   # technical English, vocabulary, exams
-├── Sight/                     # long-form article notes
-├── Research/                  # experiment notes and literature reviews
-└── Maps/                      # topic maps
-```
-
-No public mirror — the notes are private by design.
-
-</details>
+</div>
 
 ---
 
-<sub>Wir müssen wissen. Wir werden wissen.</sub>
+## About
+
+- **Focus.** Learning AI end to end — the mathematical foundations, the models, and running them on real hardware.
+- **Directions.** Mathematics, AI theory (MIT 6.S191), GPU deployment (PyTorch → ONNX → TensorRT), ROS 2 robotics, and the C++ / Python engineering behind them.
+- **Stack.** Python and C++, PyTorch, Ultralytics YOLO, OpenCV, CUDA / cuDNN, TensorRT, ROS 2, Linux under WSL2, Git.
+- **Repository.** Every step is recorded in a private notebook (STD), organized by subject.
+
+## What I'm working on
+
+- **C / C++ finals** — pointers, memory, OOP, templates, STL; notes and past-paper drills.
+- **Calculus** — single-variable limits, derivatives, integrals; exam-oriented problem sets.
+- **Python from a C++ perspective** — OOP, generators, mutability, NumPy vectorization.
+- **GPU deployment** — PyTorch → ONNX → TensorRT; preprocessing kernels and memory reuse.
+- **ROS 2** — nodes, topics, services, and a completed course project.
+
+## Selected work
+
+| Repository | What it is | Stack |
+| --- | --- | --- |
+| [foundhidden](https://github.com/Korotomx/foundhidden) | Reproducible visual lab for the FoundHidden / Obama algorithm: pixel inspector, solution library, preview and comparison, 100 tests. | Python |
+| [cloudcampus-helper](https://github.com/Korotomx/cloudcampus-helper) | Local browser automation for Moodle / H5P coursework: extract, answer, fill. | JavaScript |
+| STD (private) | Personal knowledge base for mathematics, AI, systems, and engineering notes. | Markdown |
+
+## GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" />
+</p>
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
+  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+</p>
+
+## Notes
+
+The STD notebook (private) is organized by subject: `Math/` for linear algebra, probability and calculus; `Artificial_Intelligence/` for 6.S191, CUDA / TensorRT, Python and algorithms; `LOC/` for C / C++ and Python; `ROS2/` for communication, nodes and the course project; `English/` and `Writing/` for technical English and writing; `Sight/` for long-form article notes; and `Maps/` for topic maps.
+
+<div align="center">
+
+*Wir müssen wissen. Wir werden wissen.*
+
+</div>
