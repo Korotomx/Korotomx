@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#E5E7EB">
+<title>Most Used Languages</title>
+<rect x=".5" y=".5" width="559" height="219" rx="12" fill="#12121B" stroke="#2A2A3B"/>
+<text x="26" y="37" font-size="22" font-weight="bold" fill="#A78BFA">Most Used Languages</text>
+<clipPath id="bar"><rect x="26" y="60" width="508" height="16" rx="8"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="26.000" y="60" width="404.363" height="16" fill="#e34c26"/>
+<rect x="430.363" y="60" width="34.103" height="16" fill="#3178c6"/>
+<rect x="464.466" y="60" width="31.446" height="16" fill="#3572A5"/>
+<rect x="495.911" y="60" width="28.345" height="16" fill="#555555"/>
+<rect x="524.256" y="60" width="9.744" height="16" fill="#f1e05a"/>
+</g>
+<circle cx="33" cy="109" r="7" fill="#e34c26"/>
+<text x="51" y="115">HTML</text>
+<text x="268" y="115" text-anchor="end" fill="#9CA3AF">79.6%</text>
+<circle cx="299" cy="109" r="7" fill="#3178c6"/>
+<text x="317" y="115">TypeScript</text>
+<text x="534" y="115" text-anchor="end" fill="#9CA3AF">6.7%</text>
+<circle cx="33" cy="148" r="7" fill="#3572A5"/>
+<text x="51" y="154">Python</text>
+<text x="268" y="154" text-anchor="end" fill="#9CA3AF">6.2%</text>
+<circle cx="299" cy="148" r="7" fill="#555555"/>
+<text x="317" y="154">C</text>
+<text x="534" y="154" text-anchor="end" fill="#9CA3AF">5.6%</text>
+<circle cx="33" cy="187" r="7" fill="#f1e05a"/>
+<text x="51" y="193">JavaScript</text>
+<text x="268" y="193" text-anchor="end" fill="#9CA3AF">1.9%</text>
+</svg>
