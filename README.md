@@ -42,12 +42,15 @@
 ## GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-general.svg" alt="Korotomx’s GitHub statistics" />
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-languages-commit.svg" alt="Top languages by commit" />
-</p>
-<p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-languages-repo.svg" alt="Repositories per language" />
-  <img width="49%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/stats-commits-hour.svg" alt="Commits by hour in Asia/Shanghai" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=Korotomx%27s%20GitHub%20Stats&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB&icon_color=EE8F4E&ring_color=A78BFA" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=Korotomx%27s%20GitHub%20Stats&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430&icon_color=D97706&ring_color=7C3AED" />
+    <img height="172" align="center" alt="Korotomx's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Korotomx&show_icons=true&include_all_commits=true&custom_title=Korotomx%27s%20GitHub%20Stats&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430&icon_color=D97706&ring_color=7C3AED" />
+  </picture>&nbsp;&nbsp;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=0B0B12&border_color=2A2A3B&title_color=A78BFA&text_color=E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430" />
+    <img height="172" align="center" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=Korotomx&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=FAF8F2&border_color=DDD6C8&title_color=7C3AED&text_color=1F2430" />
+  </picture>
 </p>
 
 ## Notes
