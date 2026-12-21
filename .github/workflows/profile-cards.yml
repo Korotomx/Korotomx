@@ -9,6 +9,8 @@ on:
     paths:
       - ".github/workflows/profile-cards.yml"
       - "scripts/normalize_card_heights.py"
+      - "scripts/render_work_cards.py"
+      - "scripts/render_work_cards.py"
 
 permissions:
   contents: write
@@ -37,6 +39,11 @@ jobs:
 
       - name: Normalize card heights
         run: python3 scripts/normalize_card_heights.py
+
+      - name: Generate selected work cards
+        env:
+          GH_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+        run: python3 scripts/render_work_cards.py
 
       - name: Commit cards
         run: |
