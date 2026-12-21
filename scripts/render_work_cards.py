@@ -26,9 +26,8 @@ WORK = [
     {
         "repo": "Korotomx/TRIAL",
         "title": "Korotomx/TRIAL",
-        "description": "Backward — turns a paper, lecture note or transcript into a prerequisite graph, with every edge backed by a quote.",
+        "description": "Backward — turn papers into prerequisite graphs. Live demo: prereq-graph-za77za4aexl.qoder.zone",
         "language": "TypeScript",
-        "extra": '<p align="left"><sub><a href="https://prereq-graph-za77za4aexl.qoder.zone/">Live demo ↗</a></sub></p>',
     },
     {
         "repo": "Korotomx/foundhidden",

@@ -34,9 +34,8 @@
 
 <!-- SELECTED_WORK:START -->
 <p align="left">
-  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Turn papers..." src="./assets/work-1.svg?v=f808c1b9c406" /></a>
+  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Backward — tur..." src="./assets/work-1.svg?v=b0a94e73c83f" /></a>
 </p>
-<p align="left"><sub><a href="https://prereq-graph-za77za4aexl.qoder.zone/">Live demo ↗</a></sub></p>
 <p align="left">
   <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=28ba3e1ba3fc" /></a>
 </p>
