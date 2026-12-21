@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg" alt="Korotomx — What you see is the world">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-light.svg?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg?v=2" alt="Korotomx — What you see is the world">
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&lines=Wir+m%C3%BCssen+wissen%2C+wir+werden+wissen;Ad+astra+per+aspera;Dubito+Ergo+Cogito%2C+Cogito+Ergo+Sum" alt="Wir müssen wissen, wir werden wissen" />
@@ -27,9 +27,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-dark.svg" alt="Live telemetry: contributions and STD notebook counts">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-light.svg?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/telemetry-dark.svg?v=2" alt="Live telemetry: contributions and STD notebook counts">
 </picture>
 </p>
 
@@ -56,9 +56,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake-dark.svg" alt="Contribution snake animation">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake.svg?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/output/github-snake-dark.svg?v=2" alt="Contribution snake animation">
 </picture>
 </p>
 
