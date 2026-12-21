@@ -1,0 +1,230 @@
+{
+  "owner": "Korotomx",
+  "motto": "What you see is the world.",
+  "contributions": {
+    "total": 1182,
+    "streak": 60,
+    "longest_streak": 60,
+    "active_days": 87,
+    "last30": [
+      {
+        "date": "11/23",
+        "count": 17
+      },
+      {
+        "date": "11/24",
+        "count": 11
+      },
+      {
+        "date": "11/25",
+        "count": 7
+      },
+      {
+        "date": "11/26",
+        "count": 16
+      },
+      {
+        "date": "11/27",
+        "count": 17
+      },
+      {
+        "date": "11/28",
+        "count": 20
+      },
+      {
+        "date": "11/29",
+        "count": 17
+      },
+      {
+        "date": "11/30",
+        "count": 23
+      },
+      {
+        "date": "12/01",
+        "count": 25
+      },
+      {
+        "date": "12/02",
+        "count": 9
+      },
+      {
+        "date": "12/03",
+        "count": 18
+      },
+      {
+        "date": "12/04",
+        "count": 5
+      },
+      {
+        "date": "12/05",
+        "count": 67
+      },
+      {
+        "date": "12/06",
+        "count": 74
+      },
+      {
+        "date": "12/07",
+        "count": 25
+      },
+      {
+        "date": "12/08",
+        "count": 12
+      },
+      {
+        "date": "12/09",
+        "count": 18
+      },
+      {
+        "date": "12/10",
+        "count": 5
+      },
+      {
+        "date": "12/11",
+        "count": 4
+      },
+      {
+        "date": "12/12",
+        "count": 6
+      },
+      {
+        "date": "12/13",
+        "count": 25
+      },
+      {
+        "date": "12/14",
+        "count": 6
+      },
+      {
+        "date": "12/15",
+        "count": 1
+      },
+      {
+        "date": "12/16",
+        "count": 13
+      },
+      {
+        "date": "12/17",
+        "count": 15
+      },
+      {
+        "date": "12/18",
+        "count": 14
+      },
+      {
+        "date": "12/19",
+        "count": 35
+      },
+      {
+        "date": "12/20",
+        "count": 7
+      },
+      {
+        "date": "12/21",
+        "count": 19
+      },
+      {
+        "date": "12/22",
+        "count": 7
+      }
+    ]
+  },
+  "notebook": {
+    "name": "STD",
+    "total_notes": 907,
+    "subjects": [
+      [
+        "AI",
+        323
+      ],
+      [
+        "Math",
+        288
+      ],
+      [
+        "English",
+        96
+      ],
+      [
+        "Sight",
+        63
+      ],
+      [
+        "Research",
+        36
+      ],
+      [
+        "Skills",
+        32
+      ],
+      [
+        "ROS2",
+        30
+      ],
+      [
+        "LOC",
+        28
+      ]
+    ]
+  },
+  "projects": [
+    {
+      "name": "Backward",
+      "kind": "prerequisite graphs",
+      "year": "2026"
+    },
+    {
+      "name": "FoundHidden",
+      "kind": "visual algorithm lab",
+      "year": "2026"
+    },
+    {
+      "name": "Cloudcampus Helper",
+      "kind": "browser automation",
+      "year": "2026"
+    }
+  ],
+  "timeline": [
+    [
+      "2026.08",
+      "FoundHidden v1"
+    ],
+    [
+      "2026.10",
+      "MIT 6.S191 + DeepLearningRM"
+    ],
+    [
+      "2026.11",
+      "CUDA / TensorRT deployment"
+    ],
+    [
+      "2026.11",
+      "Backward \u2014 Qoder competition"
+    ],
+    [
+      "2026.12",
+      "Cloudcampus Helper + RL lab"
+    ],
+    [
+      "2026.12",
+      "STD notebook \u00b7 900+ notes"
+    ]
+  ],
+  "now": [
+    "C / C++ finals",
+    "calculus",
+    "GPU deployment",
+    "ROS 2",
+    "knowledge systems"
+  ],
+  "palette": {
+    "bg": "#0B0B12",
+    "panel": "#12121B",
+    "border": "#2A2A3B",
+    "text": "#E5E7EB",
+    "muted": "#9CA3AF",
+    "accent": "#A78BFA",
+    "accent2": "#EE8F4E",
+    "green": "#51CF66"
+  }
+}
