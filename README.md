@@ -42,8 +42,8 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="172" align="center" alt="Korotomx's GitHub Stats" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/stats.svg?v=2" />
-  <img height="172" align="center" alt="Most Used Languages" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/top-langs.svg?v=2" />
+  <img height="172" align="center" alt="Korotomx's GitHub Stats" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/stats.svg?v=3" />
+  <img height="172" align="center" alt="Most Used Languages" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/profile/top-langs.svg?v=3" />
 </p>
 
 ## Notes
