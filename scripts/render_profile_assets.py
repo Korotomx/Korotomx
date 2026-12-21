@@ -154,7 +154,7 @@ def hero_svg(theme: str) -> str:
             )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="hero-title">
-<title id="hero-title">Korotomx — 所见即世界 / What you see is the world</title>
+<title id="hero-title">Korotomx — What you see is the world</title>
 <defs>
   <linearGradient id="hero-bg-{theme}" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="{c['bg']}"/>
@@ -192,13 +192,14 @@ def hero_svg(theme: str) -> str:
 <path d="M68 44 V34 H78 M296 44 V34 H286 M68 258 V268 H78 M296 258 V268 H286" fill="none" stroke="{c['accent']}" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
 <text x="68" y="286" font-family="{MONO}" font-size="10.5" fill="{c['muted']}" letter-spacing="1.5">VISION FIELD // 144 RECEPTORS</text>
 
-<text x="360" y="92" font-family="{MONO}" font-size="13" fill="{c['accent']}" letter-spacing="3">KOROTOMX</text>
-<text x="358" y="166" font-family="{SANS}" font-size="66" font-weight="700" fill="{c['text']}">所见即世界</text>
-<rect x="362" y="194" width="10" height="28" rx="2" fill="{c['accent2']}"/>
-<text x="384" y="218" font-family="{SANS}" font-size="28" font-weight="500" fill="{c['text']}">What you see is the world.</text>
-<text x="360" y="252" font-family="{MONO}" font-size="12.5" fill="{c['muted']}" letter-spacing="2.2">DEEP LEARNING · COMPUTER VISION · GPU DEPLOYMENT · ROBOTICS</text>
-<circle class="hero-dot" cx="365" cy="274" r="4" fill="{c['accent3']}"/>
-<text x="378" y="278" font-family="{MONO}" font-size="12" fill="{c['muted']}" letter-spacing="1">LEARNING IN PUBLIC · BUILDING FROM FIRST PRINCIPLES</text>
+<text x="360" y="76" font-family="{MONO}" font-size="13" fill="{c['accent']}" letter-spacing="3">KOROTOMX</text>
+<text x="357" y="146" font-family="{SANS}" font-size="56" font-weight="700" fill="{c['text']}" letter-spacing="0.5">WHAT YOU SEE</text>
+<text x="357" y="206" font-family="{SANS}" font-size="56" font-weight="700" fill="{c['text']}" letter-spacing="0.5">IS THE WORLD.</text>
+<rect x="360" y="224" width="8" height="24" rx="2" fill="{c['accent2']}"/>
+<text x="380" y="242" font-family="{SANS}" font-size="15.5" fill="{c['muted']}">Learning AI from first principles — mathematics, models, machines, and the notes between.</text>
+<text x="358" y="270" font-family="{MONO}" font-size="11.5" fill="{c['muted']}" letter-spacing="2.1">DEEP LEARNING · COMPUTER VISION · GPU DEPLOYMENT · ROBOTICS</text>
+<circle class="hero-dot" cx="364" cy="283" r="3.5" fill="{c['accent3']}"/>
+<text x="376" y="287" font-family="{MONO}" font-size="11" fill="{c['muted']}" letter-spacing="1">LEARNING IN PUBLIC · BUILDING FROM FIRST PRINCIPLES</text>
 </svg>'''
 
 

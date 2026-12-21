@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-light.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg" alt="Korotomx — 所见即世界 / What you see is the world">
+  <img width="100%" src="https://raw.githubusercontent.com/Korotomx/Korotomx/main/assets/hero-dark.svg" alt="Korotomx — What you see is the world">
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&lines=Wir+m%C3%BCssen+wissen%2C+wir+werden+wissen;Ad+astra+per+aspera;Dubito+Ergo+Cogito%2C+Cogito+Ergo+Sum" alt="Wir müssen wissen, wir werden wissen" />
