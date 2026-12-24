@@ -40,7 +40,7 @@
   <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=28ba3e1ba3fc" /></a>
 </p>
 <p align="left">
-  <a href="https://github.com/Korotomx/cloudcampus-helper"><img align="center" alt="Korotomx/cloudcampus-helper — Local browser..." src="./assets/work-3.svg?v=cce93453961b" /></a>
+  <a href="https://github.com/Korotomx/cloudcampus-helper"><img align="center" alt="Korotomx/cloudcampus-helper — Local browser..." src="./assets/work-3.svg?v=0495e855cca8" /></a>
 </p>
 <p align="left">
   <img align="center" alt="Korotomx/STD — Personal..." src="./assets/work-4.svg?v=174ab324dfa0" />
