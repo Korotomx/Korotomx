@@ -18,17 +18,18 @@
 
 ## About
 
-- **Focus.** Learning AI end to end — the mathematical foundations, the models, and running them on real hardware.
-- **Directions.** Mathematics, AI theory (MIT 6.S191), GPU deployment (PyTorch → ONNX → TensorRT), ROS 2 robotics, and the C++ / Python engineering behind them.
+- **Focus.** Learning AI end to end — from mathematical foundations and AI theory to running models efficiently on real hardware.
+- **Directions.** AI systems and engineering — mathematics and AI foundations, GPU deployment (PyTorch → ONNX → TensorRT, CUDA), robotics (ROS 2), and the C++ / Python engineering behind them.
 - **Stack.** Python and C++, PyTorch, Ultralytics YOLO, OpenCV, CUDA / cuDNN, TensorRT, ROS 2, Linux under WSL2, Git.
-- **Repository.** Every step is recorded in a private notebook (STD), organized by subject.
+- **Repository.** Every step is recorded in a private notebook (STD), organized by subject — notes, derivations, experiments, and failure logs.
 
 ## What I'm working on
 
+- **Model efficiency (exploring)** — reading and building reproducible experiments in pruning, quantization, and automated algorithm design.
 - **GPU deployment** — PyTorch → ONNX → TensorRT; CUDA preprocessing kernels, letterbox and memory reuse.
+- **TTS toolkit** — single-speaker GPT-SoVITS fine-tuning, evaluation and diagnostics ([TTS-Toolkit](https://github.com/Korotomx/TTS-Toolkit)).
 - **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo.
-- **ROS 2** — nodes, topics, services, and a completed course project.
-- **Knowledge systems** — a growing private notebook (STD) and small reproducible visual labs.
+- **ROS 2 & knowledge systems** — robotics course project and a growing private notebook (STD).
 
 ## Selected work
 
