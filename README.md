@@ -55,10 +55,4 @@
 
 ## Notes
 
-The STD notebook (private) is organized by subject: `Math/` for linear algebra, probability and calculus; `Artificial_Intelligence/` for 6.S191, CUDA / TensorRT, Python, algorithms and RL; `LOC/` for C / C++ and Python; `ROS2/` for communication, nodes and the course project; `English/` for technical English, vocabulary and writing; `Sight/` for long-form article notes; and `Maps/` for topic maps.
-
-<div align="center">
-
-*Wir müssen wissen. Wir werden wissen.*
-
-</div>
+The STD notebook (private) is my learning trail — part structured by subject, part curiosity cabinet. By subject: `Math/` for linear algebra, probability and calculus; `Artificial_Intelligence/` for 6.S191, CUDA / TensorRT, Python, algorithms, RL and paper notes; `LOC/` for C / C++ and Python; `ROS2/` for communication, nodes and the course project; `English/` for technical English and writing; and `Maps/` for topic maps. Beyond coursework, `Sight/` collects long-form notes on whatever caught my curiosity — from the Busy Beaver problem and Enigma to EUV lithography, superfluid helium and Docker internals — while `Artificial_Intelligence/Unlimited/` keeps shorter deep dives on AI and systems ideas.
