@@ -23,7 +23,6 @@
 
 ## What I'm working on
 
-- **Model efficiency (exploring)** — reading and building reproducible experiments in pruning, quantization, and automated algorithm design.
 - **GPU deployment** — PyTorch → ONNX → TensorRT; CUDA preprocessing kernels, letterbox and memory reuse.
 - **TTS toolkit** — single-speaker GPT-SoVITS fine-tuning, evaluation and diagnostics ([TTS-Toolkit](https://github.com/Korotomx/TTS-Toolkit)).
 - **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo.
