@@ -2,9 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Wir+m%C3%BCssen+wissen%2C+wir+werden+wissen;Ad+astra+per+aspera;Dubito+Ergo+Cogito%2C+Cogito+Ergo+Sum" alt="Wir müssen wissen, wir werden wissen" />
 
-### *所见即世界*
-
-*What you see is the world.*
+### *What you see is the world.*
 
 **Deep Learning · Computer Vision · GPU Deployment · Robotics**
 
