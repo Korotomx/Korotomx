@@ -25,8 +25,9 @@
 
 - **GPU deployment** — PyTorch → ONNX → TensorRT; CUDA preprocessing kernels, letterbox and memory reuse.
 - **TTS toolkit** — single-speaker GPT-SoVITS fine-tuning, evaluation and diagnostics ([TTS-Toolkit](https://github.com/Korotomx/TTS-Toolkit)).
-- **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo.
-- **ROS 2 & knowledge systems** — robotics course project and a growing private notebook (STD).
+- **RL lab** — small reproducible RL experiments with SB3, Gymnasium and MuJoCo; multi-seed evaluation, ablations and negative results.
+- **Research software** — QLab (private): point-in-time data correctness, calendar/day ownership, walk-forward evaluation and execution-ledger prototypes.
+- **Self-directed learning** — maintaining STD, a subject-by-subject notebook across mathematics, AI theory, CUDA/TensorRT, C++/Python and ROS 2; notes, experiment logs, failure cases and open questions.
 
 ## Selected work
 
