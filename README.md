@@ -33,10 +33,10 @@
 
 <!-- SELECTED_WORK:START -->
 <p align="left">
-  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Backward — tur..." src="./assets/work-1.svg?v=b0a94e73c83f" /></a>
+  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Backward — tur..." src="./assets/work-1.svg?v=e1d1fff095d0" /></a>
 </p>
 <p align="left">
-  <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=28ba3e1ba3fc" /></a>
+  <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=db7687307d95" /></a>
 </p>
 <p align="left">
   <a href="https://github.com/Korotomx/cloudcampus-helper"><img align="center" alt="Korotomx/cloudcampus-helper — Local browser..." src="./assets/work-3.svg?v=0495e855cca8" /></a>
