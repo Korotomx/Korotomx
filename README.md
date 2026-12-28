@@ -33,7 +33,7 @@
 
 <!-- SELECTED_WORK:START -->
 <p align="left">
-  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Backward — tur..." src="./assets/work-1.svg?v=e1d1fff095d0" /></a>
+  <a href="https://github.com/Korotomx/TRIAL"><img align="center" alt="Korotomx/TRIAL — Backward — tur..." src="./assets/work-1.svg?v=c2e62e2ed635" /></a>
 </p>
 <p align="left">
   <a href="https://github.com/Korotomx/foundhidden"><img align="center" alt="Korotomx/foundhidden — Every color..." src="./assets/work-2.svg?v=db7687307d95" /></a>
